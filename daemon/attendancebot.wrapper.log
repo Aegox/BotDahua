@@ -1,0 +1,39 @@
+2026-06-10 14:35:04 - Starting C:\Program Files\nodejs\node.exe  --harmony C:\Users\USUARIO\Documents\BotDahua\node_modules\node-windows\lib\wrapper.js --file C:\Users\USUARIO\Documents\BotDahua\index.js --scriptoptions= --log "AttendanceBot wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2026-06-10 14:35:04 - Started 8832
+2026-06-10 15:00:16 - Stopping attendancebot.exe
+2026-06-10 15:00:16 - ProcessKill 8832
+2026-06-10 15:00:17 - Found child process: 8040 Name: conhost.exe
+2026-06-10 15:00:17 - Found child process: 9748 Name: node.exe
+2026-06-10 15:00:17 - Stopping process 8040
+2026-06-10 15:00:17 - Send SIGINT 8040
+2026-06-10 15:00:17 - SIGINT to 8040 failed - Killing as fallback
+2026-06-10 15:00:17 - Found child process: 10932 Name: chrome.exe
+2026-06-10 15:00:17 - Found child process: 720 Name: chrome.exe
+2026-06-10 15:00:17 - Found child process: 5800 Name: chrome.exe
+2026-06-10 15:00:17 - Found child process: 6808 Name: chrome.exe
+2026-06-10 15:00:17 - Found child process: 6012 Name: chrome.exe
+2026-06-10 15:00:17 - Found child process: 10868 Name: chrome.exe
+2026-06-10 15:00:17 - Found child process: 8064 Name: chrome.exe
+2026-06-10 15:00:17 - Found child process: 7408 Name: chrome.exe
+2026-06-10 15:00:17 - Stopping process 720
+2026-06-10 15:00:17 - Send SIGINT 720
+2026-06-10 15:00:17 - SIGINT to 720 failed - Killing as fallback
+2026-06-10 15:00:17 - Stopping process 5800
+2026-06-10 15:00:17 - Send SIGINT 5800
+2026-06-10 15:00:17 - SIGINT to 5800 failed - Killing as fallback
+2026-06-10 15:00:17 - Stopping process 6808
+2026-06-10 15:00:17 - Send SIGINT 6808
+2026-06-10 15:00:17 - SIGINT to 6808 failed - Killing as fallback
+2026-06-10 15:00:17 - Stopping process 6012
+2026-06-10 15:00:17 - Send SIGINT 6012
+2026-06-10 15:00:17 - SIGINT to 6012 failed - Killing as fallback
+2026-06-10 15:00:17 - Stop exception
+Message:Acceso denegado
+Stacktrace:   en System.Diagnostics.Process.Kill()
+   en winsw.WrapperService.StopProcess(Int32 pid)
+   en winsw.WrapperService.StopProcessAndChildren(Int32 pid)
+   en winsw.WrapperService.StopProcessAndChildren(Int32 pid)
+   en winsw.WrapperService.StopProcessAndChildren(Int32 pid)
+   en winsw.WrapperService.StopProcessAndChildren(Int32 pid)
+   en winsw.WrapperService.StopIt()
+   en winsw.WrapperService.OnStop()
